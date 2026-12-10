@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deivid G. Santos | Tecnologia, Sistemas, Processos & Cibersegurança</title>
+    <title>Deivid G. Santos | Liderança de Operações Logísticas, Warehousing & Sistemas</title>
     <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'self';">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -19,6 +19,7 @@
     --accent: #3b82f6;
     --security-red: #ef4444;
     --encryption-gold: #f59e0b;
+    --success-green: #10b981;
     --text-main: #e2e8f0;
     --text-dim: #94a3b8;
 }
@@ -63,10 +64,11 @@ header h1 {
     display: inline-block;
     background: rgba(59,130,246,0.1);
     color: var(--accent);
-    padding: 5px 15px;
+    padding: 6px 15px;
     border-radius: 4px;
     font-family: 'JetBrains Mono', monospace;
     font-weight: 700;
+    font-size: 0.85rem;
     margin-top: 10px;
     border: 1px solid var(--accent);
 }
@@ -155,16 +157,28 @@ h2 {
     margin-bottom: 30px;
 }
 
-.focus-item { margin-bottom: 35px; }
+.focus-item { 
+    margin-bottom: 32px; 
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.focus-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
 
 .focus-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
     margin-bottom: 10px;
+    flex-wrap: wrap;
 }
 
-.focus-header h4 { color: #fff; }
+.focus-header h4 { color: #fff; font-size: 1.02rem; }
 
 .status {
     font-family: 'JetBrains Mono';
@@ -315,6 +329,10 @@ footer {
         padding-left: 0;
         padding-top: 20px;
     }
+
+    .social-links {
+        justify-content: center;
+    }
 }
 </style>
     <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
@@ -328,7 +346,7 @@ footer {
                 
                 <div class="header-info">
                     <h1>Deivid G. Santos</h1>
-                    <div class="title-badge">Tecnologia | Sistemas | Processos | Logística | Liderança</div>
+                    <div class="title-badge">Liderança de Operações Logísticas | Warehousing & Distribuição | Processos e Sistemas (SAP / WMS)</div>
                     
                     <div class="social-links">
                         <a href="https://www.linkedin.com/in/deividgsantos678" target="_blank" class="social-btn" title="LinkedIn">
@@ -347,74 +365,108 @@ footer {
                 </div>
             </div>
 
-            <p style="color: var(--text-dim); margin-top: 25px; max-width: 850px; line-height: 1.6;">
-                Profissional multidisciplinar com mais de 20 anos de experiência acumulada em tecnologia, operações, logística e infraestrutura, incluindo mais de 16 anos de atuação na Aurora EADI. Expertise consolidada no desenvolvimento e sustentação de sistemas corporativos, processos logísticos e aduaneiros, gestão de materiais, automação e liderança técnica. Domínio de sistemas ERP (SAP/Protheus), criptografia aplicada e arquitetura de servidores.
+            <p style="color: var(--text-dim); margin-top: 25px; max-width: 880px; line-height: 1.6;">
+                Profissional com mais de 20 anos de experiência em operações logísticas, cadeia de suprimentos, gestão de materiais e automação de processos, incluindo vivência direta na operação do <strong>Centro de Distribuição de Peças (CDP) da General Motors</strong> e 16 anos de atuação em terminal logístico e aduaneiro (<strong>Aurora EADI</strong>). Sólida experiência em recebimento, armazenagem, inventário, rastreabilidade, expedição, gestão de pátio (YMS) e indicadores operacionais (KPIs), com perfil analítico voltado à melhoria contínua (Lean / GMS), segurança operacional e liderança de equipes.
             </p>
         </header>
 
-        <!-- PILARES DE ATUAÇÃO MULTIDISCIPLINAR -->
+        <!-- PILARES DE ATUAÇÃO -->
         <div class="pillars">
             <div class="pillar-card">
-                <i class="fas fa-code"></i>
-                <h3>Tecnologia & Sistemas</h3>
-                <p>Desenvolvimento Backend em PHP 8.x, APIs RESTful, POO, MVC, modelagem e otimização de bancos de dados Oracle, SQL Server e MySQL.</p>
+                <i class="fas fa-warehouse"></i>
+                <h3>Operações de Warehouse</h3>
+                <p>Recebimento, conferência, armazenagem, separação (picking), expedição, inventário cíclico/geral, acuracidade de estoque e FIFO/PEPS.</p>
             </div>
             <div class="pillar-card">
-                <i class="fas fa-cogs"></i>
-                <h3>Processos & Automação</h3>
-                <p>Automação de workflows com Power Apps/Automate, integração de sistemas ERP (SAP/Protheus), rastreabilidade e melhoria operacional.</p>
+                <i class="fas fa-users-gear"></i>
+                <h3>Gestão & Liderança</h3>
+                <p>Coordenação de rotinas operacionais por turno, treinamento de equipes, eliminação de gargalos no armazém, segurança (5S / NR) e auditorias.</p>
             </div>
             <div class="pillar-card">
-                <i class="fas fa-boxes"></i>
-                <h3>Logística & Operações</h3>
-                <p>Gestão de estoques, almoxarifado, recebimento, conferência, movimentação de materiais e processos aduaneiros.</p>
+                <i class="fas fa-chart-line"></i>
+                <h3>Sistemas & BI Logístico</h3>
+                <p>ERP SAP, WMS, painéis de gestão à vista (YMS), indicadores de produtividade por turno, ocupação de armazém e automação de fluxos.</p>
             </div>
             <div class="pillar-card">
                 <i class="fas fa-shield-halved"></i>
-                <h3>Infra & Segurança</h3>
-                <p>Virtualização VMware, Active Directory, redes, criptografia AES-256/HMAC, JWT e proteção de dados sensíveis.</p>
+                <h3>Tecnologia & Segurança</h3>
+                <p>Desenvolvimento backend (PHP/APIs), bancos de dados (Oracle, SQL Server, MySQL), infraestrutura VMware e segurança da informação.</p>
             </div>
         </div>
 
         <div class="main-grid">
             <section>
-                <h2><i class="fas fa-project-diagram"></i> Projetos Destacados & Soluções</h2>
+                <h2><i class="fas fa-project-diagram"></i> Projetos & Soluções Operacionais</h2>
                 
                 <div class="cv-card">
                     <div class="focus-item">
                         <div class="focus-header">
-                            <h4>Confere Online — Fiscalização & Rastreabilidade Logística</h4>
-                            <span class="status" style="color: var(--accent);">[ MISSION_CRITICAL ]</span>
+                            <h4>Intranet Operacional, Portal do Cliente & BI Logístico</h4>
+                            <span class="status" style="color: var(--accent);">[ ENTERPRISE_OPS ]</span>
                         </div>
                         <p style="font-size: 0.9rem; color: var(--text-dim);">
-                            Plataforma corporativa para conferência remota, fiscalização e rastreabilidade de processos aduaneiros e logísticos:
+                            Arquitetura e desenvolvimento completo do ecossistema digital operacional e gerencial da Aurora EADI:
                         </p>
                         <ul class="list-tech">
-                            <li>Liderança técnica no desenvolvimento da solução de conferência remota</li>
-                            <li>Integração com monitoramento de câmeras 4K–8K e processamento de vídeo via FFmpeg</li>
-                            <li>Automação e integração de fluxos operacionais via Microsoft Teams, Power Apps e Power Automate</li>
-                            <li>Redução significativa no tempo de liberação de cargas e ganho direto de produtividade</li>
-                            <li>Trilha de auditoria segura com evidências visuais e mecanismos contra adulteração</li>
+                            <li><strong>Portal do Cliente (Self-Service):</strong> Consulta de cargas, envio documental, agendamento de retirada, emissão de Ordem de Coleta (transportadora, veículo, motorista e carga) e saldos de estoque</li>
+                            <li><strong>Gestão de Capacidade & Ocupação:</strong> Controle em tempo real de posições livres e ocupadas no armazém, curva de maiores clientes e controle de seguro de cargas</li>
+                            <li><strong>Indicadores de Produtividade por Turno:</strong> Análise de volume de recebimento, armazenagem, separação e expedição por equipe/turno</li>
+                            <li><strong>Visão Gerencial & Financeira:</strong> Relatórios completos para operação, fiscal, atendimento, comercial e projeção de faturamento sobre saldos</li>
                         </ul>
                     </div>
 
                     <div class="focus-item">
                         <div class="focus-header">
-                            <h4>ImobAxis — Platform SaaS Multi-tenant</h4>
-                            <span class="status" style="color: var(--encryption-gold);">[ SAAS_ARCHITECTURE ]</span>
+                            <h4>Gestão de Pátio e Fluxo de Docas (YMS / Gestão à Vista)</h4>
+                            <span class="status" style="color: var(--success-green);">[ REALTIME_YMS ]</span>
                         </div>
                         <p style="font-size: 0.9rem; color: var(--text-dim);">
-                            Arquitetura e desenvolvimento de plataforma SaaS imobiliária multi-tenant em PHP, com isolamento de dados, módulos financeiros e dashboards.
+                            Painéis operacionais em tempo real para controle do fluxo de veículos e otimização de docas:
                         </p>
+                        <ul class="list-tech">
+                            <li>Monitoramento de fila externa (veículos aguardando entrada) e movimentação interna no pátio</li>
+                            <li>Telas de acompanhamento de status de recebimento e expedição de cargas em tempo real</li>
+                            <li>Redução de gargalos de portaria e aumento da previsibilidade operacional</li>
+                        </ul>
                     </div>
 
-                    <div class="focus-item" style="margin-bottom: 0;">
+                    <div class="focus-item">
                         <div class="focus-header">
-                            <h4>Aurora Connect — Barramento de Integração ERP</h4>
-                            <span class="status" style="color: var(--accent);">[ API_INTEGRATION ]</span>
+                            <h4>Controle Automatizado de Jornada Térmica (Art. 253 CLT)</h4>
+                            <span class="status" style="color: var(--encryption-gold);">[ SAFETY_POKA_YOKE ]</span>
                         </div>
                         <p style="font-size: 0.9rem; color: var(--text-dim);">
-                            Integração backend via cURL e APIs RESTful para sincronização resiliente com sistemas corporativos e Protheus Cloud.
+                            Sistema de segurança do trabalho e conformidade legal para operações em câmaras frias:
+                        </p>
+                        <ul class="list-tech">
+                            <li>Monitoramento individual do tempo de permanência com painel de gestão à vista em TV</li>
+                            <li>Alerta sonoro preventivo ao atingir o limite de 100 minutos (1h40) contínuos</li>
+                            <li>Bloqueio automático de reentrada durante os 20 minutos obrigatórios de repouso térmico</li>
+                        </ul>
+                    </div>
+
+                    <div class="focus-item">
+                        <div class="focus-header">
+                            <h4>Confere Online — Fiscalização & Rastreabilidade Aduaneira</h4>
+                            <span class="status" style="color: var(--accent);">[ MISSION_CRITICAL ]</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-dim);">
+                            Plataforma corporativa integrada às exigências da Receita Federal para conferência remota e rastreabilidade logística:
+                        </p>
+                        <ul class="list-tech">
+                            <li>Integração com câmeras 4K–8K, processamento de vídeo e trilha de auditoria contra adulteração</li>
+                            <li>Automação de fluxos operacionais via Microsoft Teams, Power Apps e Power Automate</li>
+                            <li>Redução significativa no tempo de ciclo de liberação de cargas</li>
+                        </ul>
+                    </div>
+
+                    <div class="focus-item">
+                        <div class="focus-header">
+                            <h4>Aurora Connect & ImobAxis — Integrações ERP & SaaS</h4>
+                            <span class="status" style="color: var(--text-dim);">[ API_&_SAAS ]</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-dim);">
+                            Barramento de integração backend via APIs RESTful para sincronização com sistemas corporativos/ERP (Protheus Cloud) e desenvolvimento da plataforma SaaS multi-tenant ImobAxis em PHP.
                         </p>
                     </div>
                 </div>
@@ -422,10 +474,10 @@ footer {
                 <h2><i class="fas fa-history"></i> Trajetória Profissional</h2>
                 
                 <div class="cv-card">
-                    <p><strong>AURORA EADI — Estação Aduaneira do Interior</strong> (Mar/2010 – Atual)</p>
-                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Analista de Desenvolvimento de Sistemas Web / Lead Backend Developer</p>
+                    <p><strong>AURORA EADI — Estação Aduaneira do Interior</strong> (Mar/2010 – Ago/2026)</p>
+                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Coordenação de Processos Logísticos e Sistemas Operacionais (Lead Systems & Operations Analyst)</p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 8px; line-height: 1.5;">
-                        Atuação em sistemas e processos ligados a operações logísticas e aduaneiras. Liderança técnica na criação do Confere Online, automação de fluxos operacionais, otimização de bancos de dados (Oracle/SQL Server/MySQL), servidores web Apache e infraestrutura virtualizada VMware.
+                        Atuação integrada às operações de movimentação, armazenagem e liberação de cargas em terminal alfandegado de alto fluxo. Desenvolvimento da intranet logística, painéis de YMS/docas, BI de produtividade por turno, liderança técnica no Confere Online, treinamento de equipes operacionais e administração de bancos de dados (Oracle/SQL Server) e infraestrutura VMware.
                     </p>
                 </div>
 
@@ -433,80 +485,80 @@ footer {
                     <p><strong>HELLER MACHINE TOOL</strong> (2006 – 2009)</p>
                     <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Analista de Almoxarifado / Gestão de Materiais</p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 8px; line-height: 1.5;">
-                        Gestão de estoques e fluxos logísticos industriais utilizando sistema ERP SAP. Recebimento, conferência, controle de insumos da linha de produção e acompanhamento de processos fiscais.
+                        Gestão de estoques e fluxos logísticos industriais utilizando sistema ERP SAP, garantindo o abastecimento contínuo da linha de produção. Supervisão de recebimento, conferência física e fiscal, armazenagem, inventário e acuracidade de saldo.
                     </p>
                 </div>
 
                 <div class="cv-card">
                     <p><strong>PEOPLE COMPUTAÇÃO</strong> (Set/2005 – Out/2006)</p>
-                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Coordenador Técnico e Instrutor de Hardware e Redes</p>
+                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Coordenador Técnico e Instrutor</p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 8px; line-height: 1.5;">
-                        Gestão de infraestrutura para mais de 215 estações de trabalho e servidores, manutenção preventiva/corretiva, suporte avançado e treinamento em redes/Windows Server.
+                        Liderança direta de equipe de suporte e coordenação de rotinas operacionais para mais de 215 estações de trabalho e servidores, planejamento de escalas de manutenção preventiva/corretiva e treinamento técnico de equipes.
                     </p>
                 </div>
 
                 <div class="cv-card">
                     <p><strong>GENERAL MOTORS DO BRASIL</strong> (Set/1996 – Mar/2002)</p>
-                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Movimentador de Materiais / Operações Logísticas</p>
+                    <p style="font-size: 0.85rem; color: var(--accent); margin-top: 2px;">Operações Logísticas / Movimentador de Materiais (CDP Sorocaba)</p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 8px; line-height: 1.5;">
-                        Atuação direta na cadeia operacional, logística industrial e movimentação de materiais.
+                        Atuação direta na cadeia operacional do Centro de Distribuição de Peças (CDP), executando rotinas de recebimento, armazenagem, separação, movimentação de materiais e expedição dentro dos padrões de segurança, organização (5S) e disciplina operacional da GM.
                     </p>
                 </div>
 
                 <div class="cv-card">
-                    <p><strong>Além da Tecnologia</strong></p>
+                    <p><strong>Além da Operação & Tecnologia</strong></p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 10px; line-height: 1.6;">
-                        Casado há 30 anos, pai e avô. Valorizo estabilidade, responsabilidade e construção de longo prazo — princípios que aplico tanto na vida pessoal quanto na gestão de projetos, arquitetura de sistemas e segurança da informação.
+                        Casado há 30 anos, pai e avô. Valorizo estabilidade, responsabilidade e construção de longo prazo — princípios que aplico tanto na vida pessoal quanto na liderança de equipes, melhoria contínua de processos e segurança operacional.
                     </p>
                     <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 10px;">
-                        Músico e entusiasta da culinária, acredito no equilíbrio entre disciplina técnica e criatividade como parte do processo de evolução contínua.
+                        Músico e entusiasta da culinária, acredito no equilíbrio entre disciplina operacional e criatividade como base para resolver problemas complexos no dia a dia.
                     </p>
                 </div>
             </section>
 
             <aside>
-                <h2><i class="fas fa-microchip"></i> Stack Técnica</h2>
+                <h2><i class="fas fa-boxes-stacked"></i> Competências & Stack</h2>
                 <div class="skill-box">
-                    <p style="font-size: 0.8rem; margin-bottom: 10px; color: var(--accent);">BACKEND & LINGUAGENS:</p>
+                    <p style="font-size: 0.8rem; margin-bottom: 10px; color: var(--accent);">OPERAÇÕES & WAREHOUSING:</p>
                     <div class="tag-group">
-                        <span class="tag gold">PHP 8.x (20+ anos)</span>
-                        <span class="tag">POO / MVC</span>
+                        <span class="tag gold">Warehousing & Distribuição</span>
+                        <span class="tag gold">Recebimento & Expedição</span>
+                        <span class="tag">Inventário & Acuracidade</span>
+                        <span class="tag">Picking & FIFO/PEPS</span>
+                        <span class="tag">Gestão de Pátio (YMS)</span>
+                        <span class="tag">KPIs & Lean / 5S</span>
+                    </div>
+
+                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">ERP, BI & AUTOMAÇÃO:</p>
+                    <div class="tag-group">
+                        <span class="tag gold">SAP ERP (Materiais)</span>
+                        <span class="tag gold">WMS / Rastreabilidade</span>
+                        <span class="tag">Protheus Cloud</span>
+                        <span class="tag">Power Apps / Automate</span>
+                        <span class="tag">Excel & BI Operacional</span>
+                    </div>
+
+                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">DESENVOLVIMENTO & DADOS:</p>
+                    <div class="tag-group">
+                        <span class="tag">PHP 8.x / POO / MVC</span>
+                        <span class="tag">Oracle / SQL Server / MySQL</span>
                         <span class="tag">JavaScript / Node.js</span>
-                        <span class="tag">APIs RESTful / cURL</span>
-                        <span class="tag">PWA / JSON</span>
+                        <span class="tag">APIs RESTful / JSON</span>
                     </div>
 
-                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">ERP, AUTOMATION & DB:</p>
-                    <div class="tag-group">
-                        <span class="tag gold">SAP ERP</span>
-                        <span class="tag gold">Protheus Cloud</span>
-                        <span class="tag">Power Apps</span>
-                        <span class="tag">Power Automate</span>
-                        <span class="tag">Oracle / SQL Server</span>
-                        <span class="tag">MySQL</span>
-                    </div>
-
-                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">SEGURANÇA & MÍDIA:</p>
-                    <div class="tag-group">
-                        <span class="tag gold">AES-256 / HMAC</span>
-                        <span class="tag gold">HKDF / IV</span>
-                        <span class="tag">JWT / SSL/TLS</span>
-                        <span class="tag">FFmpeg (Vídeo 4K/8K)</span>
-                    </div>
-
-                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">INFRAESTRUTURA:</p>
+                    <p style="font-size: 0.8rem; margin: 25px 0 10px; color: var(--accent);">INFRA & SEGURANÇA:</p>
                     <div class="tag-group">
                         <span class="tag">VMware ESXi / vSphere</span>
-                        <span class="tag">Active Directory / GPO</span>
-                        <span class="tag">DNS / DHCP / VLANs</span>
-                        <span class="tag">WSUS / WDS / Apache</span>
+                        <span class="tag">Active Directory / VLANs</span>
+                        <span class="tag">AES-256 / HMAC / JWT</span>
+                        <span class="tag">FFmpeg (4K/8K)</span>
                     </div>
                 </div>
 
                 <h2><i class="fas fa-university"></i> Educação</h2>
                 <div class="cv-card" style="padding: 15px;">
-                    <p style="font-size: 0.85rem;"><strong>Gestão da Tecnologia da Informação</strong></p>
-                    <p style="font-size: 0.75rem; color: var(--text-dim);">Faculdade Metropolitana (Conclusão: 2026)</p>
+                    <p style="font-size: 0.85rem;"><strong>Tecnólogo em Gestão da Tecnologia da Informação</strong></p>
+                    <p style="font-size: 0.75rem; color: var(--text-dim);">Faculdade Metropolitana (Concluído em Dez/2026)</p>
                 </div>
 
                 <h2><i class="fa-brands fa-linkedin"></i> Perfil LinkedIn</h2>
@@ -586,7 +638,7 @@ footer {
         </div>
 
         <footer>
-            D.G.S // MULTIDISCIPLINARY_TECH // 2026 // SOROCABA-SP
+            D.G.S // LOGISTICS_OPERATIONS_&_TECH // 2026 // SOROCABA-SP
         </footer>
         <div class="security-badges" style="margin-top: 10px;" align="center">
             <img src="https://img.shields.io/badge/Security-SSL_Encrypted-brightgreen?style=flat-square&logo=letsencrypt" alt="SSL">
